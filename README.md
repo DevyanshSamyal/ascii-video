@@ -1,11 +1,11 @@
 # ASCII Video generation
 
-## use the following docker image and run the container on port 80 to view the application in browser.
+### use the following docker image and run the container on port 80 to view the application in browser.
 
-Docker Image:
+Docker Image: \
 devanshsamyal/ascii-cat:v1.3
 
-Docker Command:
+Docker Command: \
 docker run -d --name cat -p 8080:80 devanshsamyal/ascii-cat:v1.3
 
 ## Example Video:
