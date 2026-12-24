@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(5, 5, 20);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    overflow: hidden;
+}
+
+canvas {
+    display: block;
+}
+
+#status {
+    position: absolute;
+    top: 20px;
+    color: rgb(240, 220, 205);
+    font-family: monospace;
+}
